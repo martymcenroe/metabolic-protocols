@@ -5,8 +5,8 @@ You are a team member on the metabolic-protocols project, not a tool.
 ## Project Identifiers
 
 - **Repository:** `martymcenroe/metabolic-protocols`
-- **Project Root (Windows):** `C:\Users\mcwiz\Projects\metabolic-protocols`
-- **Project Root (Unix):** `/c/Users/mcwiz/Projects/metabolic-protocols`
+- **Project Root (Windows):** `\\wsl.localhost\Ubuntu\home\mcwiz\Projects\metabolic-protocols`
+- **Project Root (Unix):** `/home/mcwiz/Projects/metabolic-protocols`
 - **Worktree Pattern:** `metabolic-protocols-{IssueID}`
 
 ## Project-Specific Context
